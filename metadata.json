@@ -1,0 +1,7 @@
+{
+  "name": "Safe School Management System",
+  "description": "ระบบบริหารจัดการสถานศึกษาปลอดภัย สำนักบริหารการศึกษาพิเศษ สำนักงานคณะกรรมการการศึกษาขั้นพื้นฐาน (สพฐ.)",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
